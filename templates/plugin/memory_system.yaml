@@ -1,0 +1,5 @@
+id: {{name}}
+backend_config:
+  type: {{type_name}}
+  name: {{type_name}}
+  top_k: 5

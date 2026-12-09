@@ -1,0 +1,30 @@
+[project]
+name = "heams-memory-{{dash_name}}"
+version = "0.1.0"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+description = "{{name}} memory plugin for HEAMS."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "heams>=1.0.0",
+]
+
+[project.entry-points."heams.memory_systems"]
+{{name}} = "heams_memory_{{name}}.plugin:plugin"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv.sources]
+# HEAMS is not on PyPI; this expects a checkout next to this repository.
+heams = { path = "../../../heams/python_package", editable = true }
+
+[tool.pytest.ini_options]
+markers = [
+    "integration: marks tests that need live external services",
+]

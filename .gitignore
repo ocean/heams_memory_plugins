@@ -1,0 +1,15 @@
+# Python.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Secrets.
+.env
+
+# Local runs; publish chosen results under results/published/.
+results/scratch/
+
+# Local exploration and testing artifacts.
+/.artifacts/
