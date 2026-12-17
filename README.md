@@ -2,7 +2,7 @@
 
 Memory-system plugins for [HEAMS](https://github.com/milatechtransfer/heams),
 the Holistic Evaluation of Agent Memory Systems framework, with the configs and
-results of benchmarking them.
+results of benchmarking them and evaluating them using the in-development [Agent Memory System Card](https://github.com/mila-iqia/agent-memory-system-card).
 
 ## Layout
 
